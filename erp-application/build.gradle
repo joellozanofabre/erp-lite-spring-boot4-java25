@@ -1,0 +1,6 @@
+// erp-application: casos de uso / servicios de aplicación
+
+dependencies {
+    implementation project(':erp-common')
+    implementation project(':erp-domain')
+}

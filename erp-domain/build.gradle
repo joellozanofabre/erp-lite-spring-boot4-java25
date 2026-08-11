@@ -1,0 +1,5 @@
+// erp-domain: entidades y reglas de negocio puras
+
+dependencies {
+    implementation project(':erp-common')
+}

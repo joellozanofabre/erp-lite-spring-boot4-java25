@@ -1,0 +1,13 @@
+// erp-api: capa de exposición REST. Único módulo que aplica el plugin de Spring Boot
+// y que incluye spring-boot-starter-web.
+
+apply plugin: 'org.springframework.boot'
+
+dependencies {
+    implementation 'org.springframework.boot:spring-starter-boot-starter-web'
+    implementation project(':erp-common')
+    implementation project(':erp-domain')
+    implementation project(':erp-application')
+    implementation project(':erp-infrastructure')
+
+}

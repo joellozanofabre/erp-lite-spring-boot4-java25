@@ -1,0 +1,5 @@
+// erp-common: utilidades y clases compartidas transversalmente (no depende de otros módulos)
+
+dependencies {
+    // Sin dependencias adicionales por ahora; lombok ya viene del build.gradle raíz
+}

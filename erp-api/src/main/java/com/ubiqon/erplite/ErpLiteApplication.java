@@ -1,4 +1,4 @@
-package com.ubiqon.erplite.pruebas;
+package com.ubiqon.erplite;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

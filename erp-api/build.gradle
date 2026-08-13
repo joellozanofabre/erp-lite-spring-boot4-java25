@@ -4,10 +4,12 @@
 apply plugin: 'org.springframework.boot'
 
 dependencies {
-    implementation 'org.springframework.boot:spring-starter-boot-starter-web'
+    // Spring Web solo para el módulo API
+    implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation project(':erp-common')
     implementation project(':erp-domain')
     implementation project(':erp-application')
     implementation project(':erp-infrastructure')
 
 }
+
